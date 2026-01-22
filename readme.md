@@ -1,52 +1,85 @@
-----------------------------------
-ESPANHOL
-----------------------------------
+# Projeto Teste => Test_Sps_Back
 
-## Prueba NODE
+Este projeto foi desenvolvido para fins de teste.
 
-- Crear un CRUD (API REST) en Node para el registro de usuarios.
-- Para la creación de la prueba, utilizar un repositorio falso de usuarios (puede ser en memoria).
+Abaixo estão as instruções para configurar e rodar a aplicação localmente.
 
-## Reglas
+---
 
-- Debe existir un usuario administrador previamente registrado para utilizar la autenticación (no es necesario cifrar la contraseña):
-{
-  "name": "admin",
-  "email": "admin@spsgroup.com.br",
-  "type": "admin",
-  "password": "1234"
-}
+## 📋 Pré-requisitos
 
-- Crear una ruta de autenticación (token Jwt).
-- Las rutas de la API solo pueden ser ejecutadas si el usuario está autenticado.
-- Debe ser posible añadir usuarios con los campos: email, nombre, type, password.
-- No debe ser posible registrar un correo electrónico ya existente.
-- Debe ser posible eliminar usuarios.
-- Debe ser posible modificar los datos de un usuario.
+Antes de iniciar, certifique-se de ter as seguintes ferramentas instaladas:
 
+- Node.js (recomendado versão LTS)
+- npm ou yarn
+- Git
+- Visual Studio Code
+- MYSQL
 
-----------------------------------
-PORTUGUÊS
-----------------------------------
+---
 
-# Teste NODE
+## 📦 Clonando o repositório
 
-- Criar um CRUD (API REST) em node para cadastro de usuários
-- Para a criação do teste utilizar um repositório fake dos usuários. (Pode ser em memória)
+Você pode clonar o projeto utilizando HTTPS ou SSH.
 
-## Regras
+### HTTPS
 
-- Deve existir um usuário admin previamente cadastrado para utilizar autenticação (não precisa criptografar a senha);
-  {
-    name: "admin",
-    email: "admin@spsgroup.com.br",
-    type: "admin"
-    password: "1234"
-  }
+```bash
+git clone https://github.com/martinscjhon/test_sps_back.git
+```
 
-- Criar rota de autenticação (Jwt token)
-- As rotas da API só podem ser executadas se estiver autenticada
-- Deve ser possível adicionar usuários. Campos: email, nome, type, password
-- Não deve ser possível cadastrar o e-mail já cadastrado
-- Deve ser possível remover usuário
-- Deve ser possível alterar os dados do usuário
+### SSH
+
+```bash
+git clone git@github.com:martinscjhon/test_sps_back.git
+```
+
+### 📂 Acessando o projeto
+
+Após clonar o repositório, entre na pasta do projeto e abra no VS Code:
+
+```bash
+cd test_sps_back
+code .
+```
+
+### 📥 Instalando as dependências
+
+Instale as dependências do projeto utilizando o gerenciador de pacotes de sua preferência:
+
+Usando npm =>
+npm install
+
+Usando yarn =>
+yarn
+
+### ▶️ Executando o projeto
+
+Após a instalação das dependências, execute o projeto com o comando:
+
+Usando npm =>
+npm run dev
+
+Usando yarn =>
+yarn dev
+
+### 👉 Observações iniciais
+
+No arquivo .env, certifique-se de colocar seu usuário e senha do MYSQL. Após essa inclusão, habilite o campo TYPEORM_SYNCHRONIZE como true para sincronizar as entidades do projeto.
+
+### 🌐 Acessando a aplicação
+
+A aplicação estará disponível na porta: 3000
+
+Acesse: http://localhost:3000/health e verá a API online.
+
+### 🛠️ Tecnologias/Ferramentas utilizadas
+
+- Node.js
+- npm / Yarn
+- TypeORM
+- JWT
+- Express
+- Crypto
+- Typescript
+- Nodemon

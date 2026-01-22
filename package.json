@@ -1,17 +1,52 @@
 {
-  "name": "test-sps-server",
-  "version": "1.0.0",
-  "main": "index.js",
-  "license": "MIT",
-  "scripts": {
-    "dev": " nodemon --inspect=7000 src/index.js"
-  },
   "dependencies": {
+    "@types/express": "^5.0.0",
+    "axios": "^1.9.0",
+    "bcrypt": "^6.0.0",
+    "body-parser": "^1.20.3",
     "cors": "^2.8.5",
-    "dotenv": "^16.4.5",
-    "express": "^4.19.1"
+    "crypto": "^1.0.1",
+    "crypto-js": "^4.2.0",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "moment": "^2.30.1",
+    "mysql2": "^2.3.3",
+    "ts-node": "10.9.1",
+    "ts-node-dev": "^2.0.0",
+    "tsconfig-paths": "^4.2.0",
+    "typeorm": "0.3.10",
+    "typescript": "^5.7.3",
+    "uuid": "^11.0.5"
   },
+  "description": "Projeto teste",
   "devDependencies": {
-    "nodemon": "^3.1.0"
-  }
+    "@commitlint/cli": "^19.6.1",
+    "@commitlint/config-conventional": "^19.6.0",
+    "@types/bcrypt": "^6.0.0",
+    "@types/cors": "^2.8.19",
+    "@types/crypto-js": "^4.2.2",
+    "@types/jsonwebtoken": "^9.0.8",
+    "@types/node": "^18.11.9",
+    "@types/uuid": "^8.3.4",
+    "@typescript-eslint/eslint-plugin": "^5.42.1",
+    "@typescript-eslint/parser": "^5.42.1",
+    "eslint": "^8.57.0",
+    "eslint-config-airbnb-base": "^15.0.0",
+    "eslint-config-prettier": "^8.5.0",
+    "eslint-plugin-import": "^2.31.0",
+    "eslint-plugin-jest": "^27.1.4",
+    "eslint-plugin-prettier": "^4.2.1",
+    "nodemon": "^3.1.9",
+    "prettier-eslint-cli": "^7.1.0",
+    "typescript-eslint": "^7.12.0"
+  },
+  "license": "MIT",
+  "main": "index.js",
+  "name": "my_albums",
+  "scripts": {
+    "commitlint": "commitlint --edit",
+    "dev": "NODE_ENV=development ts-node-dev --require tsconfig-paths/register src/index.ts"
+  },
+  "version": "1.0.0"
 }
